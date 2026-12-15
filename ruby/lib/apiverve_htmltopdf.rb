@@ -4,6 +4,6 @@ require_relative "apiverve_htmltopdf/client"
 
 module APIVerve
   module Htmltopdf
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
